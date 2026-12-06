@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/header.gif" alt="Header" width="100%" />
+</p>
+
 # 💫 About Me:
 I work as a Backend Developer at Lãberit.
 
